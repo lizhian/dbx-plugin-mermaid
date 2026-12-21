@@ -33,3 +33,7 @@ The command builds the native backend for the current host, stages `manifest.jso
 Source code and unsigned candidates stay in this repository. DBX users install the DBX Store-signed assets exposed by the official catalog.
 
 Do not submit ordinary plugin source to `t8y2/dbx`; that repository accepts plugin host, SDK, CLI, schema, documentation, and official-example changes.
+
+## License
+
+[MITNC-1.0](LICENSE)
